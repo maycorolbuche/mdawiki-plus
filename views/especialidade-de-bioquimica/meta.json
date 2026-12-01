@@ -1,0 +1,9 @@
+{
+    "title": "Especialidade de Bioquímica",
+    "description": "Guia ilustrado da Especialidade de Bioquímica do Clube de Desbravadores: água, carboidratos, lipídios, proteínas, enzimas, metabolismo, glicólise, ciclo de Krebs e DNA.",
+    "image": "imgs/capa-laboratorio.jpg",
+    "type": "especialidade-desbravadores",
+    "code": "CS-021",
+    "area": "Ciência e Saúde",
+    "reference-link": "https://mda.wiki.br/Especialidade-de-Bioquímica/"
+}
