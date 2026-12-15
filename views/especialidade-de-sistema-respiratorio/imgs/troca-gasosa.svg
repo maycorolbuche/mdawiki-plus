@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 380" role="img" aria-labelledby="title desc">
+<title id="title">Troca gasosa no alvéolo</title><desc id="desc">Oxigênio passa do ar alveolar ao sangue; gás carbônico passa do sangue ao alvéolo.</desc>
+<style>:root{--ink:#0b2a33;--teal:#0f766e;--coral:#f0624d;--air:#e5f6f3;--blood:#fce5de}text{font-family:Arial,sans-serif;fill:var(--ink);font-size:19px}.head{font-size:22px;font-weight:bold}.o2{fill:var(--teal)}.co2{fill:var(--coral)}</style>
+<defs><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="var(--teal)"/></marker><marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="var(--coral)"/></marker></defs>
+<rect x="20" y="15" width="580" height="140" rx="65" fill="var(--air)" stroke="var(--teal)" stroke-width="2"/>
+<text x="310" y="57" text-anchor="middle" class="head">Alvéolo — ar</text><text x="310" y="89" text-anchor="middle">O₂ entra na inspiração</text><text x="310" y="120" text-anchor="middle">CO₂ sai na expiração</text>
+<rect x="20" y="247" width="580" height="120" rx="40" fill="var(--blood)" stroke="var(--coral)" stroke-width="2"/>
+<text x="310" y="294" text-anchor="middle" class="head">Capilar — sangue</text><text x="310" y="330" text-anchor="middle">Hemácias recebem O₂ e liberam CO₂</text>
+<path d="M170 150V253" stroke="var(--teal)" stroke-width="6" marker-end="url(#o)"/><path d="M445 250V146" stroke="var(--coral)" stroke-width="6" marker-end="url(#c)"/>
+<text x="185" y="209" class="o2">O₂ ↓</text><text x="348" y="209" class="co2">CO₂ ↑</text>
+<text x="310" y="235" text-anchor="middle" font-size="15">Membrana alveolocapilar</text>
+</svg>
