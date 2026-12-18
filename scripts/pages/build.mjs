@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { readOptional, renderCatalog, renderPage } from './render.mjs';
 
 const output = 'dist';
+const buildVersion = Date.now();
 const local = process.argv.includes('--local');
 const githubPages = process.argv.includes('--github-pages');
 const localUrl = 'http://localhost:8006';
@@ -64,7 +65,11 @@ for (const dir of dirs.sort((a, b) => a.name.localeCompare(b.name))) {
       return true;
     },
   });
-  await writeFile(join(pageDir, 'index.html'), renderPage(html, slug, meta ?? {}, origin, basePath));
+  const versionedHtml = html.replace(
+    /(<link\b[^>]*?\shref\s*=\s*)(["'])((?:\.\/)?style\.min\.css)(?:\?[^"'#]*)?(#[^"']*)?\2/gi,
+    (_, prefix, quote, stylesheet, fragment = '') => prefix + quote + stylesheet + '?v=' + buildVersion + fragment + quote,
+  );
+  await writeFile(join(pageDir, 'index.html'), renderPage(versionedHtml, slug, meta ?? {}, origin, basePath));
   await writeFile(join(pageDir, 'meta.json'), JSON.stringify(manifest.bySlug[slug]));
 }
 
