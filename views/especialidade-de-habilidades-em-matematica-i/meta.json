@@ -1,0 +1,9 @@
+{
+    "title": "Especialidade de Habilidades em Matemática I",
+    "description": "Material educativo ilustrado da especialidade Habilidades em Matemática I (CS-031) do Clube de Desbravadores: sistema decimal, operações, símbolos, potências, frações, porcentagens e geometria.",
+    "image": "imgs/capa-matematica.webp",
+    "type": "especialidade-desbravadores",
+    "code": "CS-031",
+    "area": "Ciência e Saúde",
+    "reference-link": "https://mda.wiki.br/Especialidade-de-Habilidades-em-Matemática-I/"
+}
