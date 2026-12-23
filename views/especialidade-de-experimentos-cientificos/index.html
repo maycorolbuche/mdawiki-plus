@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.min.css">
+</head>
+
+<body>
+
+  <header class="cover">
+    <img src="imgs/hero-laboratorio.jpg"
+      alt="Bancada de laboratório caseiro com frascos coloridos, lupa, muda de feijão, laranja, bússola e caderno de anotações"
+      width="1400" height="788">
+    <div class="cover-top">
+      <div class="wrap mono">
+        <span data-id="meta-area"></span>
+      </div>
+    </div>
+    <div class="cover-body wrap">
+      <h1>Experimentos <em>Científicos</em></h1>
+      <p class="deck">Um ovo, uma banana, duas laranjas e uma garrafa PET. Com o que existe na cozinha de casa dá para
+        enxergar as leis que governam o Universo — e quem as criou.</p>
+      <div class="badges mono" data-id="meta">
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ PARA QUE SERVEM ============ -->
+    <section class="grid-paper">
+      <div class="wrap">
+        <div class="intro">
+          <div>
+            <p class="kicker mono">Ponto de partida</p>
+            <h2>Para que servem os experimentos científicos?</h2>
+            <p class="dropcap">Um experimento é uma pergunta feita à natureza de um jeito organizado. Em vez de apenas
+              acreditar que algo é verdade, o cientista monta uma situação controlada, muda uma coisa de cada vez,
+              observa o que acontece e anota o resultado. Se a ideia estava certa, o experimento confirma; se estava
+              errada, ele mostra — e isso também é uma descoberta.</p>
+            <ul class="uses">
+              <li><b>Testar hipóteses</b>Confirmar ou derrubar uma explicação antes de aceitá-la como verdadeira.</li>
+              <li><b>Observar fenômenos de perto</b>Tornar visível o que normalmente passa despercebido: o ar, a luz, as
+                cargas elétricas, o campo magnético.</li>
+              <li><b>Descobrir causa e efeito</b>Entender o que provoca o quê, mudando um fator por vez e comparando com
+                um grupo de controle.</li>
+              <li><b>Permitir que outros repitam</b>Um resultado só vale para a ciência quando qualquer pessoa, seguindo
+                os mesmos passos, chega ao mesmo lugar.</li>
+              <li><b>Aprender de verdade e criar soluções</b>Remédios, vacinas, aviões, celulares e alimentos mais
+                seguros nasceram de experimentos — e quem faz com as próprias mãos nunca mais esquece.</li>
+            </ul>
+          </div>
+          <aside>
+            <figure class="tilt-r">
+              <div class="photo"><img src="imgs/metodo-cientifico.jpg"
+                  alt="Caderno de observações com desenhos a lápis, lupa, béquer, óculos de proteção e cronômetro"
+                  width="1400" height="788" loading="lazy"></div>
+              <figcaption>O caderno de anotações é a ferramenta mais importante do laboratório. Desenhe, meça e escreva
+                tudo o que observar.</figcaption>
+            </figure>
+            <p class="pull">Experimentar é trocar o “eu acho” pelo “eu vi, medi e posso mostrar de novo”.</p>
+          </aside>
+        </div>
+
+        <ol class="method">
+          <li><b>Observar</b>Perceber algo curioso no mundo ao redor.</li>
+          <li><b>Perguntar</b>“Por que isso acontece?”</li>
+          <li><b>Supor</b>Criar uma hipótese: uma resposta possível.</li>
+          <li><b>Experimentar</b>Montar o teste e mudar uma variável por vez.</li>
+          <li><b>Analisar</b>Comparar os resultados com a hipótese.</li>
+          <li><b>Concluir e contar</b>Registrar e compartilhar para que outros repitam.</li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="safety">
+      <div class="wrap">
+        <h3>Antes de começar</h3>
+        <p>Faça os experimentos com um adulto ou conselheiro por perto — principalmente os que usam <strong>vela, prego
+            e agulha</strong>. Use seringa <strong>sem agulha</strong>, proteja a mesa, não desperdice comida (a banana
+          e as laranjas podem virar lanche!) e deixe tudo limpo no final.</p>
+      </div>
+    </div>
+
+    <!-- ============ MOVIMENTO E ENERGIA ============ -->
+    <section class="dark">
+      <div class="wrap">
+        <div class="chapter">
+          <p class="kicker mono">Mecânica</p>
+          <h2>Movimento <span>&amp;</span> energia</h2>
+          <p>Por que as coisas paradas querem continuar paradas? E para onde vai a energia de um balanço? Um ovo cru e
+            duas laranjas respondem.</p>
+        </div>
+
+        <article class="exp">
+          <figure class="media">
+            <div class="photo"><img src="imgs/ovo-inercia.jpg"
+                alt="Ovo cru equilibrado sobre um rolinho de papelão, em cima de uma forma de alumínio apoiada num copo com água"
+                width="1400" height="1050" loading="lazy"></div>
+            <figcaption>A torre da inércia: copo com água, forminha, rolinho de papelão e o ovo cru no topo.
+            </figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">Primeira Lei de Newton</span>
+            <h3>O ovo que não quis sair do lugar</h3>
+            <p class="lead">Todo corpo continua parado, ou em movimento reto e com velocidade constante, a menos que uma
+              força o obrigue a mudar. Essa é a Lei da Inércia.</p>
+            <ul class="kit">
+              <li>ovo de galinha cru</li>
+              <li>copo com água</li>
+              <li>forminha ou pedaço de papelão</li>
+              <li>rolinho de papel higiênico</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Encha o copo com água até uns três quartos e coloque a forminha (ou o papelão) em cima dele.</li>
+              <li>Ponha o rolinho de papelão em pé no centro da forminha, bem alinhado com a boca do copo, e deite o ovo
+                cru sobre o rolinho.</li>
+              <li>Com a mão aberta, dê um golpe rápido e firme na borda da forminha, <strong>de lado</strong>, na
+                horizontal.</li>
+              <li>A forminha sai voando, leva o rolinho junto… e o ovo cai direto dentro da água, inteiro.</li>
+            </ol>
+            <div class="why">
+              <h4 style="margin-top:0">A ciência por trás</h4>
+              <p>A força da sua mão atuou na forminha, não no ovo. Como o golpe é muito rápido, quase nenhuma força
+                horizontal chega até o ovo. Ele estava em repouso e, por <strong>inércia</strong>, tende a continuar em
+                repouso. Sem apoio, a única força que sobra é a gravidade — e ele cai em linha reta dentro do copo.</p>
+              <p>Quanto maior a massa, maior a inércia: por isso o ovo, mais pesado que o rolinho, “resiste” mais a ser
+                arrastado.</p>
+            </div>
+            <h4>Segundo teste: o ovo teimoso</h4>
+            <p>Gire o ovo cru deitado sobre a mesa, pare-o encostando um dedo por um instante e solte. Ele volta a girar
+              sozinho! A casca parou, mas a clara e a gema líquidas continuaram em movimento lá dentro — inércia outra
+              vez. Um ovo cozido, que é sólido por dentro, para de vez. É assim que se descobre, sem quebrar, qual ovo
+              está cru.</p>
+            <aside class="fact"><b>No dia a dia:</b> é a inércia que joga o seu corpo para a frente quando o ônibus
+              freia. O cinto de segurança existe para aplicar a força que faz você parar junto com o carro.</aside>
+          </div>
+        </article>
+
+        <article class="exp flip">
+          <figure class="media">
+            <div class="photo"><img src="imgs/laranjas-pendulo.jpg"
+                alt="Duas laranjas penduradas por barbantes em um barbante esticado entre duas cadeiras; uma delas balança"
+                width="1400" height="1050" loading="lazy"></div>
+            <figcaption>Pêndulos acoplados: um barbante esticado entre duas cadeiras e uma laranja em cada fio.
+            </figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">Energia cinética</span>
+            <h3>As laranjas que conversam</h3>
+            <p class="lead">Energia cinética é a energia que um corpo tem por estar em movimento. Quanto mais massa e,
+              principalmente, quanto mais velocidade, maior ela é.</p>
+            <ul class="kit">
+              <li>barbante</li>
+              <li>duas laranjas</li>
+              <li>duas cadeiras</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Estique um pedaço de barbante entre os encostos de duas cadeiras, sem deixá-lo muito tenso.</li>
+              <li>Amarre cada laranja em um barbante e pendure as duas no fio esticado, a um palmo uma da outra e com
+                fios do <strong>mesmo comprimento</strong>.</li>
+              <li>Deixe as duas paradas. Puxe uma delas para trás e solte.</li>
+              <li>Observe por um minuto: a primeira vai perdendo o balanço enquanto a segunda, que estava parada, começa
+                a se mover. Depois a situação se inverte, várias vezes.</li>
+            </ol>
+            <div class="formula">E<sub>c</sub> = (m · v²) ÷ 2 &nbsp;&nbsp;→&nbsp;&nbsp; massa × velocidade ao quadrado,
+              dividido por 2</div>
+            <div class="why">
+              <h4 style="margin-top:0">A ciência por trás</h4>
+              <p>Quando você ergue a laranja, ela ganha <strong>energia potencial gravitacional</strong> (energia
+                guardada pela altura). Ao soltar, essa energia vira <strong>energia cinética</strong>: no ponto mais
+                baixo a laranja está o mais rápido possível. Subindo do outro lado, a cinética volta a ser potencial.
+              </p>
+              <p>O barbante de cima liga os dois pêndulos. A cada vaivém, um pouquinho da energia da primeira laranja
+                passa pelo fio para a segunda. A energia não some nem aparece do nada: ela se <strong>transfere</strong>
+                e se <strong>transforma</strong>. Aos poucos, o atrito com o ar a converte em calor, e tudo para.</p>
+            </div>
+            <aside class="fact alt"><b>Faça a conta:</b> como a velocidade está ao quadrado, dobrar a velocidade
+              multiplica a energia cinética por quatro. Por isso uma batida a 80 km/h é quatro vezes mais violenta que a
+              40 km/h.</aside>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ VIDA E QUÍMICA ============ -->
+    <section class="grid-paper">
+      <div class="wrap">
+        <div class="chapter">
+          <p class="kicker mono">Biologia e química</p>
+          <h2>Vida <span>&amp;</span> matéria</h2>
+          <p>Uma planta que procura a luz, uma fruta que escurece e dois líquidos que se recusam a se misturar: a
+            química acontece o tempo todo na cozinha.</p>
+        </div>
+
+        <article class="exp">
+          <figure class="media">
+            <div class="photo"><img src="imgs/feijao-luz.jpg"
+                alt="Muda de feijão dentro de uma caixa de papelão, crescendo inclinada em direção a um furo por onde entra luz do sol"
+                width="1400" height="1050" loading="lazy"></div>
+            <figcaption>Em poucos dias a muda se curva e cresce na direção do único ponto por onde a luz entra.
+            </figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">Fotossíntese</span>
+            <h3>O feijão que foi atrás do Sol</h3>
+            <p class="lead">Fotossíntese é o processo pelo qual as plantas usam a energia da luz para transformar água e
+              gás carbônico em alimento (glicose), liberando oxigênio.</p>
+            <ul class="kit">
+              <li>muda de feijão</li>
+              <li>caixa de papelão com tampa</li>
+              <li>luz solar</li>
+              <li>água</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Germine alguns feijões em algodão úmido ou terra até surgirem as primeiras folhas. Separe duas mudas
+                parecidas.</li>
+              <li>Faça um único furo, do tamanho de uma moeda, em uma das laterais da caixa.</li>
+              <li>Coloque uma muda dentro da caixa, longe do furo, e feche. Deixe a caixa em um lugar onde o Sol bata no
+                furo. A outra muda fica fora da caixa, no claro: ela é o <strong>controle</strong>.</li>
+              <li>Regue as duas igualmente e observe durante 5 a 7 dias, abrindo a caixa só para regar.</li>
+            </ol>
+            <div class="formula">6 CO₂ + 6 H₂O + luz → C₆H₁₂O₆ + 6 O₂</div>
+            <div class="why">
+              <h4 style="margin-top:0">O que acontece e por quê</h4>
+              <p>A muda da caixa se entorta e cresce em direção ao furo. Ela fica mais comprida, fina e pálida que a
+                muda de fora. Isso mostra que a planta <strong>precisa de luz</strong>: sem luz não há fotossíntese, e
+                sem fotossíntese não há alimento.</p>
+              <p>A luz é captada pela <strong>clorofila</strong>, o pigmento verde que fica nos cloroplastos das folhas.
+                A água sobe pelas raízes, o gás carbônico entra por poros minúsculos chamados estômatos e, com a energia
+                da luz, a planta fabrica glicose e solta oxigênio no ar.</p>
+              <p>O movimento em direção à luz chama-se <strong>fototropismo</strong>. Um hormônio vegetal, a auxina, se
+                acumula no lado sombreado do caule e faz as células dali se alongarem mais — o caule se curva para o
+                lado iluminado.</p>
+            </div>
+            <aside class="fact"><b>Curiosidade:</b> cerca de metade do oxigênio que respiramos não vem das florestas, e
+              sim de algas e bactérias microscópicas do oceano que também fazem fotossíntese.</aside>
+          </div>
+        </article>
+
+        <article class="exp flip">
+          <figure class="media">
+            <div class="photo"><img src="imgs/banana-oxidacao.jpg"
+                alt="Dois pratos com rodelas de banana: à esquerda escurecidas, à direita claras, ao lado de meio limão"
+                width="1400" height="1050" loading="lazy"></div>
+            <figcaption>Mesma banana, mesmo tempo de espera. À direita, as rodelas receberam gotas de limão.
+            </figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">Oxidação de frutos</span>
+            <h3>Por que a banana escurece?</h3>
+            <p class="lead">Quando a fruta é cortada ou amassada, substâncias que estavam separadas dentro das células
+              se encontram com o oxigênio do ar. O resultado é o escurecimento.</p>
+            <ul class="kit">
+              <li>uma banana</li>
+              <li>faca sem ponta</li>
+              <li>três pratinhos</li>
+              <li>limão</li>
+              <li>filme plástico ou pote com tampa</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Corte a banana em rodelas e divida em três pratinhos.</li>
+              <li>Prato 1: deixe as rodelas ao ar, sem nada. Prato 2: pingue suco de limão sobre elas. Prato 3: cubra
+                bem com filme plástico ou feche num pote.</li>
+              <li>Espere de 30 a 60 minutos e compare as cores.</li>
+            </ol>
+            <div class="why">
+              <h4 style="margin-top:0">A ciência por trás</h4>
+              <p>A banana tem uma enzima chamada <strong>polifenoloxidase</strong> e substâncias chamadas compostos
+                fenólicos. Com as células rompidas, a enzima usa o <strong>oxigênio do ar</strong> para oxidar esses
+                compostos, que se transformam em pigmentos marrons (melaninas). É o escurecimento enzimático, o mesmo
+                que acontece com maçã, pera, batata e abacate.</p>
+            </div>
+            <h4>O que impede a oxidação</h4>
+            <ul class="tips">
+              <li><strong>Suco de limão, laranja ou abacaxi:</strong> a vitamina C (ácido ascórbico) é antioxidante e
+                reage com o oxigênio antes da fruta; a acidez também atrapalha o trabalho da enzima.</li>
+              <li><strong>Tirar o contato com o ar:</strong> filme plástico, pote fechado, embalagem a vácuo ou
+                mergulhar em água ou calda de açúcar.</li>
+              <li><strong>Frio:</strong> na geladeira a enzima trabalha bem mais devagar.</li>
+              <li><strong>Calor:</strong> cozinhar ou escaldar destrói a enzima — por isso banana assada não escurece do
+                mesmo jeito.</li>
+              <li><strong>Mel ou açúcar:</strong> formam uma camada protetora sobre a fruta.</li>
+            </ul>
+            <aside class="fact alt"><b>Vale saber:</b> banana escurecida não está estragada. Muda a cor e um pouco o
+              sabor, mas ela continua boa para comer — ótima para bolo e vitamina.</aside>
+          </div>
+        </article>
+
+        <article class="exp">
+          <figure class="media">
+            <div class="photo"><img src="imgs/agua-oleo.jpg"
+                alt="Dois copos: um com água e açúcar dissolvido, transparente; outro com água e uma camada dourada de óleo por cima"
+                width="1400" height="1050" loading="lazy"></div>
+            <figcaption>À esquerda, água com açúcar: uma fase só. À direita, água e óleo: duas fases bem separadas.
+            </figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">Misturas</span>
+            <h3>Juntos e misturados — ou não</h3>
+            <p class="lead">Mistura é a união de duas ou mais substâncias. O que muda é se conseguimos, ou não, enxergar
+              cada uma delas.</p>
+            <ul class="kit">
+              <li>copo transparente</li>
+              <li>água</li>
+              <li>açúcar</li>
+              <li>óleo de cozinha</li>
+              <li>colher</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Encha o copo com água até a metade. Acrescente uma colher de açúcar e mexa bem.</li>
+              <li>Olhe o copo contra a luz: o açúcar “sumiu”. Prove uma gotinha: ele continua lá.</li>
+              <li>Agora despeje devagar dois dedos de óleo. Ele fica por cima da água.</li>
+              <li>Mexa com força e espere. As gotinhas de óleo sobem e a camada se forma de novo.</li>
+            </ol>
+            <div class="compare">
+              <div><b>Homogênea</b>
+                <p>Água + açúcar. Tem aspecto uniforme, <strong>uma única fase</strong>: não dá para distinguir os
+                  componentes nem com microscópio. Também é chamada de solução — o açúcar é o soluto e a água, o
+                  solvente.</p>
+              </div>
+              <div><b>Heterogênea</b>
+                <p>Água açucarada + óleo. Tem <strong>duas ou mais fases</strong> visíveis, com uma linha de separação
+                  entre elas. Outros exemplos: água e areia, granito, salada de frutas.</p>
+              </div>
+            </div>
+            <div class="why">
+              <h4 style="margin-top:0">A ciência por trás</h4>
+              <p>As moléculas de água são <strong>polares</strong> (têm um lado levemente positivo e outro negativo) e
+                as de açúcar também; por isso se atraem e o açúcar se espalha por igual. O óleo é
+                <strong>apolar</strong> e não se liga à água: “semelhante dissolve semelhante”. E ele fica em cima
+                porque é <strong>menos denso</strong> — cerca de 0,92 g/cm³ contra 1,0 g/cm³ da água.
+              </p>
+            </div>
+            <aside class="fact"><b>Vá além:</b> pingue detergente e mexa. As moléculas do detergente têm uma ponta que
+              gosta de água e outra que gosta de gordura, e conseguem “segurar” as duas juntas. É assim que a louça fica
+              limpa. E se você colocar açúcar demais, sobra um depósito no fundo: a mistura passa a ser heterogênea.
+            </aside>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ AR E PRESSÃO ============ -->
+    <section class="dark">
+      <div class="wrap">
+        <div class="chapter">
+          <p class="kicker mono">Fluidos</p>
+          <h2>Ar <span>&amp;</span> pressão</h2>
+          <p>O ar é invisível, mas ocupa espaço, tem massa e empurra tudo ao redor. Uma seringa e uma garrafa PET tornam
+            isso impossível de ignorar.</p>
+        </div>
+
+        <article class="exp">
+          <figure class="media">
+            <div class="photo"><img src="imgs/seringa-ar.jpg"
+                alt="Mãos segurando uma seringa descartável sem agulha, com ar dentro" width="1400" height="1050"
+                loading="lazy"></div>
+            <figcaption>Seringa descartável sem agulha: o cilindro parece vazio, mas está cheio de ar.</figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">O ar é matéria</span>
+            <h3>A seringa “vazia” que não fecha</h3>
+            <p class="lead">Matéria é tudo aquilo que tem massa e ocupa lugar no espaço. O ar passa nos dois testes.</p>
+            <ul class="kit">
+              <li>seringa descartável sem agulha</li>
+              <li>copo com água (opcional)</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Puxe o êmbolo até o meio da seringa. Ela se enche de ar.</li>
+              <li>Tampe bem o bico com a ponta do dedo e tente empurrar o êmbolo até o fim.</li>
+              <li>Você não consegue: ele vai até certo ponto e trava. Solte o êmbolo e ele volta sozinho, como uma mola.
+              </li>
+              <li>Ainda com o bico tampado, puxe o êmbolo para trás e solte: ele é “sugado” de volta.</li>
+              <li>Repita com a seringa cheia de água. Agora o êmbolo quase não se mexe.</li>
+            </ol>
+            <div class="why">
+              <h4 style="margin-top:0">A ciência por trás</h4>
+              <p>Se a seringa estivesse realmente vazia, o êmbolo chegaria ao fim sem esforço. Ele trava porque há algo
+                lá dentro <strong>ocupando espaço</strong>: o ar. Como o ar é um gás, suas moléculas estão bem afastadas
+                e podem ser apertadas (o ar é <strong>compressível</strong>), mas quanto mais apertadas, mais pressão
+                fazem de volta — por isso o êmbolo retorna. A água, um líquido, praticamente não se comprime.</p>
+              <p>Quando você puxa o êmbolo com o bico tampado, a pressão dentro diminui e a pressão atmosférica do lado
+                de fora o empurra de volta.</p>
+            </div>
+            <aside class="fact"><b>O ar pesa!</b> Cada metro cúbico de ar tem cerca de 1,2 kg. O ar de um quarto de 4 m
+              × 4 m com 2,5 m de altura pesa perto de 48 kg. Ele é formado por 78% de nitrogênio, 21% de oxigênio e 1%
+              de outros gases.</aside>
+          </div>
+        </article>
+
+        <article class="exp flip">
+          <figure class="media">
+            <div class="photo"><img src="imgs/submarino-garrafa.jpg"
+                alt="Mão apertando uma garrafa PET cheia de água com uma tampa de caneta e massinha flutuando no meio"
+                width="1400" height="1050" loading="lazy"></div>
+            <figcaption>O mergulhador de tampa de caneta: aperte a garrafa e ele desce; solte e ele sobe.</figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">Alteração de pressão</span>
+            <h3>O submarino na garrafa</h3>
+            <p class="lead">Este brinquedo de quase 400 anos é conhecido como ludião, ou mergulhador de Descartes. Ele
+              sobe e desce obedecendo à pressão da sua mão.</p>
+            <ul class="kit">
+              <li>garrafa PET transparente com tampa</li>
+              <li>tampa de caneta</li>
+              <li>tubo de caneta</li>
+              <li>água</li>
+              <li>massa de modelar</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Se a tampa da caneta tiver um furinho na ponta, vede-o com massa de modelar. Prenda uma bolinha de
+                massinha na haste da tampa para servir de lastro.</li>
+              <li>Teste em um copo com água: a tampa deve boiar em pé, com a abertura para baixo, uma bolha de ar presa
+                dentro e só a pontinha fora da água. Ponha ou tire massinha até acertar.</li>
+              <li>Encha a garrafa até a boca, coloque o mergulhador e feche bem.</li>
+              <li>Aperte a garrafa com as mãos: ele afunda. Solte: ele sobe. Com um aperto médio, ele fica parado no
+                meio.</li>
+              <li><strong>Versão com o tubo da caneta:</strong> corte um pedaço do tubo transparente, feche uma ponta
+                com massinha e use-o no lugar da tampa. Pelo tubo dá para ver a água entrando quando você aperta.</li>
+            </ol>
+            <div class="why">
+              <h4 style="margin-top:0">A ciência por trás</h4>
+              <p>Ao apertar a garrafa você aumenta a pressão da água, e essa pressão se espalha por igual em todo o
+                líquido (<strong>Princípio de Pascal</strong>). A água quase não se comprime, mas a bolha de ar dentro
+                da tampa sim: ela encolhe (<strong>Lei de Boyle</strong> — mais pressão, menos volume) e entra água no
+                lugar.</p>
+              <p>Com mais água e menos ar, o mergulhador fica mais denso que a água em volta, o <strong>empuxo</strong>
+                já não vence o peso e ele afunda. Soltando a garrafa, a pressão cai, a bolha se expande, expulsa a água
+                e ele sobe.</p>
+            </div>
+            <aside class="fact alt"><b>Igual ao de verdade:</b> submarinos têm tanques de lastro. Para descer, enchem os
+              tanques de água; para subir, injetam ar comprimido e expulsam a água. Os peixes fazem o mesmo com a bexiga
+              natatória.</aside>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ LUZ ============ -->
+    <section class="grid-paper">
+      <div class="wrap">
+        <div class="chapter">
+          <p class="kicker mono">Óptica</p>
+          <h2>Os truques <span>da luz</span></h2>
+          <p>Óptica é a parte da Física que estuda a luz: como ela viaja, reflete, se desvia e forma imagens. Dois
+            experimentos mostram duas regras fundamentais.</p>
+        </div>
+
+        <article class="exp">
+          <figure class="media">
+            <div class="photo"><img src="imgs/camara-escura.jpg"
+                alt="Vela acesa diante de uma lata com um furo; no papel vegetal do outro lado aparece a imagem invertida da chama"
+                width="1400" height="1050" loading="lazy"></div>
+            <figcaption>No papel vegetal, a chama aparece de cabeça para baixo.</figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">Câmara escura</span>
+            <h3>O mundo de ponta-cabeça</h3>
+            <p class="lead">A câmara escura de orifício é a avó de todas as máquinas fotográficas — e funciona com uma
+              lata e um prego.</p>
+            <ul class="kit">
+              <li>lata ou caixa</li>
+              <li>prego e martelo</li>
+              <li>vela</li>
+              <li>papel vegetal ou manteiga</li>
+              <li>elástico ou fita</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Com ajuda de um adulto, faça um furo bem pequeno com o prego no centro do fundo da lata. (Se usar
+                caixa, fure uma lateral e recorte uma janela na lateral oposta.)</li>
+              <li>Cubra a boca aberta da lata com papel vegetal bem esticado e prenda com o elástico. Essa é a sua tela.
+              </li>
+              <li>Em um ambiente escuro, acenda a vela e aponte o furinho para a chama, a uns 20 ou 30 cm de distância.
+              </li>
+              <li>Olhe o papel vegetal por trás: a chama aparece <strong>invertida</strong>. Aproxime e afaste a lata e
+                veja a imagem crescer e diminuir.</li>
+            </ol>
+            <div class="why">
+              <h4 style="margin-top:0">A ciência por trás</h4>
+              <p>A luz se propaga em <strong>linha reta</strong>. Cada ponto da vela emite raios em todas as direções,
+                mas só um feixe estreito de cada ponto passa pelo furo. O raio que sai do topo da chama desce em linha
+                reta e atinge a parte de baixo da tela; o que sai da base sobe e atinge a parte de cima. Os raios se
+                cruzam no orifício e a imagem se forma de cabeça para baixo e com os lados trocados.</p>
+              <p>Furo pequeno dá imagem nítida, porém escura; furo grande dá imagem clara, porém borrada.</p>
+            </div>
+            <aside class="fact"><b>Você tem duas:</b> o olho humano é uma câmara escura. A pupila é o orifício, o
+              cristalino é a lente e a retina é a tela. A imagem chega invertida à retina — é o cérebro que a “desvira”.
+              O princípio já era descrito há mil anos pelo cientista árabe Ibn al-Haytham.</aside>
+          </div>
+        </article>
+
+        <article class="exp flip">
+          <figure class="media">
+            <div class="photo"><img src="imgs/canudo-refracao.jpg"
+                alt="Canudo listrado dentro de um copo com água, parecendo quebrado na superfície" width="1400"
+                height="1050" loading="lazy"></div>
+            <figcaption>O canudo está inteiro. Quem “quebrou” foi o caminho da luz.</figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">Refração</span>
+            <h3>O canudo quebrado</h3>
+            <p class="lead">Refração é o desvio que a luz sofre ao passar de um meio transparente para outro, porque sua
+              velocidade muda.</p>
+            <ul class="kit">
+              <li>copo de vidro transparente</li>
+              <li>canudo</li>
+              <li>água</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Coloque o canudo inclinado no copo vazio e olhe de lado: nada de estranho.</li>
+              <li>Encha o copo com água até dois terços, sem tirar o canudo.</li>
+              <li>Olhe de lado, na altura da superfície da água: o canudo parece partido e deslocado. Olhando de cima, a
+                parte submersa parece mais curta e mais levantada.</li>
+              <li>Mova o canudo de um lado para o outro do copo e veja o “pedaço de baixo” mudar de lugar e de grossura.
+              </li>
+            </ol>
+            <div class="why">
+              <h4 style="margin-top:0">A ciência por trás</h4>
+              <p>No ar, a luz viaja a cerca de 300 000 km/s; na água, a uns 225 000 km/s. Ao sair da água para o ar, os
+                raios que vêm da parte submersa do canudo mudam de velocidade e de <strong>direção</strong>. Nosso
+                cérebro supõe que a luz veio sempre em linha reta e “enxerga” o canudo em uma posição onde ele não está.
+              </p>
+              <p>A medida desse desvio é o <strong>índice de refração</strong>: 1,00 para o ar, 1,33 para a água e cerca
+                de 1,5 para o vidro. O copo redondo cheio de água ainda funciona como uma lente, aumentando a parte de
+                baixo do canudo.</p>
+            </div>
+            <aside class="fact alt"><b>Refração por toda parte:</b> é ela que faz a piscina parecer mais rasa do que é,
+              que permite às lentes dos óculos corrigir a visão e que, dentro das gotas de chuva, separa a luz branca
+              nas cores do arco-íris.</aside>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ELETRICIDADE E MAGNETISMO ============ -->
+    <section class="dark">
+      <div class="wrap">
+        <div class="chapter">
+          <p class="kicker mono">Eletromagnetismo</p>
+          <h2>Forças <span>invisíveis</span></h2>
+          <p>Algumas forças agem à distância, sem encostar em nada. Um pente levanta papel; uma agulha encontra o Norte.
+          </p>
+        </div>
+
+        <article class="exp">
+          <figure class="media">
+            <div class="photo"><img src="imgs/pente-eletricidade.jpg"
+                alt="Pente de plástico azul atraindo pedacinhos de papel picado, com uma flanela de lã ao lado"
+                width="1400" height="1050" loading="lazy"></div>
+            <figcaption>Depois de esfregado na lã, o pente levanta os papeizinhos sem tocar neles.</figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">Eletricidade estática</span>
+            <h3>O pente que virou ímã de papel</h3>
+            <p class="lead">Eletricidade estática é o acúmulo de cargas elétricas paradas na superfície de um objeto.
+            </p>
+            <ul class="kit">
+              <li>pente de plástico</li>
+              <li>flanela de lã</li>
+              <li>papel picado</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Pique um pedaço de papel em pedacinhos bem pequenos e espalhe sobre a mesa.</li>
+              <li>Aproxime o pente: nada acontece.</li>
+              <li>Esfregue o pente na flanela de lã com vigor, por uns 20 segundos, sempre com as mãos secas.</li>
+              <li>Aproxime de novo, sem encostar: os papeizinhos pulam e grudam no pente. Alguns depois são lançados
+                para longe.</li>
+            </ol>
+            <div class="why">
+              <h4 style="margin-top:0">A ciência por trás</h4>
+              <p>Toda matéria é feita de átomos, que têm prótons (carga positiva) e elétrons (carga negativa) em
+                quantidades iguais — por isso os objetos costumam ser neutros. No atrito, <strong>elétrons passam da lã
+                  para o plástico</strong>: o pente fica com elétrons sobrando (carga negativa) e a lã, com elétrons
+                faltando (carga positiva). É a <strong>eletrização por atrito</strong>.</p>
+              <p>O papel é neutro, mas quando o pente negativo chega perto, as cargas dentro de cada pedacinho se
+                rearranjam: o lado próximo ao pente fica levemente positivo (<strong>indução</strong>). Cargas opostas
+                se atraem, e o papel salta. Ao tocar o pente, parte do papel recebe elétrons, fica com a mesma carga
+                dele e é repelida.</p>
+            </div>
+            <aside class="fact"><b>De onde vem a palavra:</b> há 2 600 anos o grego Tales de Mileto notou que o âmbar
+              esfregado atraía palha. Âmbar, em grego, é <em>élektron</em> — daí “eletricidade”. O raio é a mesma coisa
+              em escala gigante: cargas acumuladas nas nuvens que se descarregam de uma vez. O experimento funciona
+              melhor em dias secos, porque a umidade do ar rouba as cargas.</aside>
+          </div>
+        </article>
+
+        <article class="exp flip">
+          <figure class="media">
+            <div class="photo"><img src="imgs/bussola-caseira.jpg"
+                alt="Copo com água, uma rodela de cortiça boiando com uma agulha em cima e um ímã ao lado" width="1400"
+                height="1050" loading="lazy"></div>
+            <figcaption>Bússola caseira: uma agulha imantada livre para girar sobre a água.</figcaption>
+          </figure>
+          <div class="text">
+            <span class="tag mono">Magnetismo da Terra</span>
+            <h3>A agulha que sabe onde fica o Norte</h3>
+            <p class="lead">A Terra se comporta como um ímã gigante, cercada por um campo magnético que orienta qualquer
+              agulha imantada.</p>
+            <ul class="kit">
+              <li>agulha de costura</li>
+              <li>ímã</li>
+              <li>rodela de cortiça</li>
+              <li>copo com água</li>
+            </ul>
+            <h4>Como fazer</h4>
+            <ol class="steps">
+              <li>Esfregue um dos polos do ímã na agulha, do buraco até a ponta, <strong>sempre no mesmo
+                  sentido</strong>, de 30 a 50 vezes, levantando o ímã na volta.</li>
+              <li>Corte uma rodela fina de cortiça e deite a agulha sobre ela (ou espete-a atravessada).</li>
+              <li>Coloque a cortiça para boiar no centro do copo com água, longe de objetos de metal e de aparelhos
+                eletrônicos.</li>
+              <li>A agulha gira devagar e para apontando na direção Norte–Sul. Gire o copo: ela volta para a mesma
+                direção. Confira com uma bússola de verdade.</li>
+              <li>Aproxime o ímã: a agulha passa a obedecer a ele, que está muito mais perto e é mais forte ali do que o
+                campo da Terra.</li>
+            </ol>
+            <div class="why">
+              <h4 style="margin-top:0">A ciência por trás</h4>
+              <p>No aço da agulha existem regiões minúsculas que funcionam como pequenos ímãs, cada uma apontando para
+                um lado. Ao passar o ímã sempre no mesmo sentido, elas se alinham e a agulha vira um ímã, com polo norte
+                e polo sul.</p>
+              <p>Flutuando na água, quase sem atrito, a agulha fica livre para girar e se alinha com as linhas do
+                <strong>campo magnético terrestre</strong>, que saem de uma região polar do planeta e entram na outra.
+                Polos opostos se atraem: a ponta “norte” da agulha é puxada para o polo magnético que fica perto do
+                Norte geográfico.
+              </p>
+            </div>
+            <aside class="fact alt"><b>Norte que não é bem o Norte:</b> o polo magnético não fica exatamente sobre o
+              polo geográfico, e ainda se desloca dezenas de quilômetros por ano. A diferença entre os dois chama-se
+              declinação magnética, e todo bom navegador de mapa e bússola precisa corrigi-la.</aside>
+          </div>
+        </article>
+
+        <figure class="banner">
+          <img src="imgs/terra-magnetismo.jpg"
+            alt="Ilustração da Terra envolta por linhas de campo magnético que desviam o vento solar, com auroras nos polos"
+            width="1400" height="788" loading="lazy">
+          <div>
+            <h3>O escudo invisível do planeta</h3>
+            <p>O campo magnético da Terra nasce a mais de 2 900 km de profundidade, no núcleo externo, onde ferro e
+              níquel derretidos se movem e geram correntes elétricas — e toda corrente elétrica cria magnetismo. Esse
+              campo forma a magnetosfera, que desvia o vento solar, um fluxo de partículas carregadas vindas do Sol. Sem
+              ela, a atmosfera seria lentamente arrancada. Quando parte dessas partículas escapa para perto dos polos e
+              atinge o ar, o céu se acende: são as auroras. Tartarugas marinhas, pombos e aves migratórias usam o mesmo
+              campo como mapa.</p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ BÍBLIA ============ -->
+    <section class="bible">
+      <div class="wrap">
+        <div class="cols">
+          <figure class="tilt-l">
+            <div class="photo"><img src="imgs/daniel-experimento.jpg"
+                alt="Ilustração de Daniel e seus três amigos comendo legumes e bebendo água no palácio da Babilônia, com o banquete do rei ao fundo"
+                width="1400" height="1050" loading="lazy"></div>
+            <figcaption>Daniel, Hananias, Misael e Azarias na corte da Babilônia (Daniel 1).</figcaption>
+          </figure>
+          <div>
+            <p class="kicker mono">Um experimento na Bíblia</p>
+            <h2>O teste dos dez dias</h2>
+            <p>Levados cativos para a Babilônia, Daniel e seus três amigos foram escolhidos para servir no palácio e
+              deveriam comer da mesa do rei Nabucodonosor. Decidido a não se contaminar, Daniel propôs ao encarregado
+              algo que tem todos os ingredientes de um experimento:</p>
+            <blockquote>“Experimenta, peço-te, os teus servos dez dias; e que se nos deem legumes a comer e água a
+              beber.”<cite>Daniel 1:12</cite></blockquote>
+            <p>Havia uma <strong>hipótese</strong> (a alimentação simples os deixaria melhores), um <strong>grupo de
+                teste</strong> (os quatro hebreus), um <strong>grupo de controle</strong> (os jovens que comiam as
+              iguarias do rei), um <strong>prazo</strong> (dez dias) e uma <strong>comparação final</strong> das
+              aparências. Resultado: “ao fim dos dez dias, a sua aparência era melhor; estavam eles mais robustos do que
+              todos os jovens que comiam das finas iguarias do rei” (Daniel 1:15).</p>
+            <p class="answer">A única coisa que fez esse experimento dar certo foi Deus. Daniel decidiu ser fiel,
+              confiou — e o Senhor honrou essa fidelidade.</p>
+            <p>O próprio texto explica: “a estes quatro jovens Deus deu o conhecimento e a inteligência” (Daniel 1:17).
+              Dez dias de legumes e água, sozinhos, não explicariam tamanha diferença; a dieta foi o meio, mas a causa
+              foi a bênção de Deus sobre quem escolheu obedecer.</p>
+          </div>
+        </div>
+
+        <div class="others">
+          <article><span class="mono">1 Reis 18</span>
+            <h4>Elias no Carmelo</h4>
+            <p>Dois altares, dois sacrifícios e uma regra: o Deus que respondesse com fogo seria o verdadeiro. Elias
+              ainda encharcou o altar com doze cântaros de água. O que fez dar certo? Só o poder de Deus, em resposta à
+              oração.</p>
+          </article>
+          <article><span class="mono">Juízes 6:36-40</span>
+            <h4>A lã de Gideão</h4>
+            <p>Gideão pediu orvalho só na lã e, na noite seguinte, só no chão — repetiu o teste invertendo as condições,
+              como um bom cientista. A resposta veio de Deus nas duas vezes.</p>
+          </article>
+          <article><span class="mono">Malaquias 3:10</span>
+            <h4>“Fazei prova de mim”</h4>
+            <p>O próprio Deus convida a experimentar a Sua fidelidade. E Paulo aconselha: “Examinai tudo. Retende o bem”
+              (1 Tessalonicenses 5:21).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESUMO ============ -->
+    <section class="dark">
+      <div class="wrap">
+        <div class="chapter">
+          <p class="kicker mono">Para revisar</p>
+          <h2>Tudo em <span>uma página</span></h2>
+          <p>Cada experimento, o conceito que ele demonstra e a ideia principal para explicar ao seu instrutor.</p>
+        </div>
+        <div class="recap">
+          <article><span class="mono">Para que servem</span>
+            <h4>Experimentos</h4>
+            <p>Testar hipóteses, observar fenômenos em condições controladas e obter resultados que outros possam
+              repetir.</p>
+          </article>
+          <article><span class="mono">Ovo cru</span>
+            <h4>1ª Lei de Newton</h4>
+            <p>Um corpo em repouso tende a ficar em repouso; em movimento, tende a continuar. O ovo cai reto no copo
+              porque a força foi aplicada só na forminha.</p>
+          </article>
+          <article><span class="mono">Feijão na caixa</span>
+            <h4>Fotossíntese</h4>
+            <p>Luz + água + gás carbônico → glicose + oxigênio. A planta cresce em direção à luz porque depende dela
+              para se alimentar.</p>
+          </article>
+          <article><span class="mono">Banana</span>
+            <h4>Oxidação</h4>
+            <p>Enzima + oxigênio do ar escurecem a fruta cortada. Limão (vitamina C), frio e falta de contato com o ar
+              impedem.</p>
+          </article>
+          <article><span class="mono">Água, açúcar e óleo</span>
+            <h4>Misturas</h4>
+            <p>Homogênea: uma fase só (água e açúcar). Heterogênea: mais de uma fase visível (água e óleo).</p>
+          </article>
+          <article><span class="mono">Pente e papel</span>
+            <h4>Eletricidade estática</h4>
+            <p>O atrito transfere elétrons da lã para o pente; carregado, ele atrai o papel neutro por indução.</p>
+          </article>
+          <article><span class="mono">Seringa</span>
+            <h4>O ar é matéria</h4>
+            <p>O êmbolo não chega ao fim porque o ar ocupa espaço. Ele também tem massa e pode ser comprimido.</p>
+          </article>
+          <article><span class="mono">Duas laranjas</span>
+            <h4>Energia cinética</h4>
+            <p>Energia do movimento: Ec = m·v²/2. Ela vem da energia potencial e se transfere de uma laranja para a
+              outra pelo barbante.</p>
+          </article>
+          <article><span class="mono">Garrafa PET</span>
+            <h4>Pressão</h4>
+            <p>Apertar aumenta a pressão, comprime a bolha de ar, o mergulhador fica mais denso e afunda. Soltar faz o
+              contrário.</p>
+          </article>
+          <article><span class="mono">Lata e vela</span>
+            <h4>Câmara escura</h4>
+            <p>A luz anda em linha reta; os raios se cruzam no orifício e formam uma imagem invertida.</p>
+          </article>
+          <article><span class="mono">Copo e canudo</span>
+            <h4>Refração</h4>
+            <p>A luz muda de velocidade e de direção ao passar da água para o ar; por isso o canudo parece quebrado.</p>
+          </article>
+          <article><span class="mono">Agulha e ímã</span>
+            <h4>Magnetismo terrestre</h4>
+            <p>A Terra é um grande ímã. A agulha imantada, livre na água, alinha-se com o campo magnético e aponta
+              Norte–Sul.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+    </div>
+  </footer>
+
+</body>
+
+</html>
